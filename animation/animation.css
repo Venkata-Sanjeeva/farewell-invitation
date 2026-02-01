@@ -1,0 +1,94 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 95vh;
+  background: #f9f9f9;
+}
+
+.invite-text {
+  font-size: 1.6rem;
+  line-height: 1.8;
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Background container */
+.particles {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+  background: radial-gradient(circle at top, #1b1b2f, #000);
+}
+
+/* Floating dots */
+.particles span {
+  position: absolute;
+  bottom: -150px;
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 50%;
+  animation: floatUp 18s linear infinite;
+}
+
+/* Random sizes & positions */
+.particles span:nth-child(1) { left: 10%; animation-duration: 12s; }
+.particles span:nth-child(2) { left: 20%; animation-duration: 16s; width: 8px; height: 8px; }
+.particles span:nth-child(3) { left: 30%; animation-duration: 20s; }
+.particles span:nth-child(4) { left: 40%; animation-duration: 14s; width: 10px; height: 10px; }
+.particles span:nth-child(5) { left: 50%; animation-duration: 18s; }
+.particles span:nth-child(6) { left: 60%; animation-duration: 22s; }
+.particles span:nth-child(7) { left: 70%; animation-duration: 15s; width: 9px; height: 9px; }
+.particles span:nth-child(8) { left: 80%; animation-duration: 19s; }
+.particles span:nth-child(9) { left: 90%; animation-duration: 13s; }
+.particles span:nth-child(10){ left: 95%; animation-duration: 17s; }
+
+/* Animation */
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% { opacity: 0.3; }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+
+.blur-text {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.blur-char {
+  display: inline-block;
+  opacity: 0;
+  filter: blur(8px);
+  transform: translateY(-20px);
+  animation: charReveal 0.5s ease forwards;
+}
+
+.text-2xl {
+  font-size: 1.8rem;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
+
+@keyframes charReveal {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
